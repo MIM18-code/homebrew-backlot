@@ -1,6 +1,6 @@
 cask "backlot" do
-  version "0.7.0-beta.12"
-  sha256 "ea41fb8e1d0092256e128c26402e0c35bbc94a79733115048db81e33c5664c85"
+  version "0.8.0-beta.1"
+  sha256 "bf163e52967aad4bb0ecc182fade17bd45215d712d8b603e1463d5d025f136d0"
 
   url "https://github.com/MIM18-code/homebrew-backlot/releases/download/v#{version}/Backlot-#{version}.dmg"
   name "Backlot"
@@ -37,7 +37,7 @@ cask "backlot" do
 
   caveats <<~EOS
     Script import, the script viewer, actor sides, tagged FDX export and PDF
-    printing are included. Advanced Gorilla and Movie Magic budget formats
-    require a separately configured integration; PDF and CSV exports are included.
+    printing are included, and so are PDF and CSV exports. Gorilla workbooks and
+    budget and schedule XML need a separately configured integration.
   EOS
 end
