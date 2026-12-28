@@ -1,6 +1,6 @@
 cask "backlot" do
-  version "0.8.0-beta.4"
-  sha256 "0c1052fba0ae0f082611dd2eda00a6eef8878fff2a4b2241b8e208795d269fea"
+  version "0.8.0-beta.5"
+  sha256 "73686b4aaf417ab6b109dfca622a2de71da77a9722ea4c3428f25b9d7f2297e2"
 
   url "https://github.com/MIM18-code/homebrew-backlot/releases/download/v#{version}/Backlot-#{version}.dmg"
   name "Backlot"
